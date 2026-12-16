@@ -1,1 +1,1 @@
-# -bayesian-network-fire-fusion-spec
+# 贝叶斯网络多源火情融合算法
